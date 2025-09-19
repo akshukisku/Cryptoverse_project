@@ -10,6 +10,17 @@
   box-sizing: border-box;
   font-family: "Outfit", sans-serif;
 }
+body {
+  /* background-color: #02171d; */
+  height: 100%;
+  width: 100%;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: #02171d;
+}
 /* common element */
 :root {
   --box-color: #0e413e;
@@ -63,6 +74,17 @@ img {
 }
 
 /* navbar */
+.navbar-last {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.navbar-last i {
+  font-size: 30px;
+  color: white;
+  cursor: pointer;
+  display: none;
+}
 nav {
   background-color: #042832;
   padding: 10px 5px;
@@ -411,10 +433,11 @@ nav .active {
 .exchange-section {
   background-color: #042129;
   position: relative;
+  overflow: hidden;
 }
 .list-part {
   display: flex;
-  gap: 20px;
+  gap: 10px;
   margin: 20px 0;
 }
 
@@ -423,10 +446,11 @@ nav .active {
   background-color: #042832;
   border-radius: 6px;
   display: flex;
+  max-width: 420px;
+  width: 100%;
   align-items: center;
-  justify-content: space-between;
-  padding: 15px 20px;
-  flex: 1; /* ✅ takes full available space */
+  justify-content: space-around;
+  padding: 15px 20px; /* ✅ takes full available space */
 }
 
 .box-1 label {
@@ -442,7 +466,7 @@ nav .active {
   color: #fff;
   font-size: 18px;
   text-align: right;
-  flex: 1;
+  flex: 0.1;
 }
 
 /* Currency Box */
@@ -839,13 +863,225 @@ nav .active {
   line-height: 1.6;
 }
 
-.last-part {
-  background-color: red;
+.last-partly {
+  /* background-color: red; */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
+
 .profile-part figure {
   max-width: 70px;
 }
 
+.addbutton {
+  background-color: #0a3d4b;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.addbutton i {
+  color: #04dfbf;
+}
+.profile-part {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.text-section h4 {
+  color: white;
+  font-size: 18px;
+}
+.text-section p {
+  color: white;
+  font-size: 16px;
+  opacity: 80%;
+}
+
+/* branmidng */
+.branding {
+  background-color: rgba(255, 255, 255, 0.2);
+  position: relative;
+}
+.branding .container {
+  /* background-color: red; */
+  background-color: ;
+}
+
+.card-image figure {
+  max-width: 300px;
+}
+.trading-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  background-color: ;
+}
+.card-text {
+  /* background-color: red; */
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+}
+
+.card-text h2 {
+  color: white;
+  font-size: 45px;
+  font-weight: 500;
+}
+.card-text p {
+  color: white;
+  opacity: 50%;
+  padding: 10px 0;
+  line-height: 1.6;
+}
+.card-image {
+  margin-top: 120px;
+}
+
+.register-button {
+  background-color: #00d1a7;
+  padding: 20px 25px;
+  border-radius: 60px;
+  font-size: 17px;
+  font-weight: 500;
+}
+/* footer */
+
+.logo-section figure {
+  max-width: 540px;
+}
+
+.texting-section p {
+  color: white;
+  opacity: 50%;
+  padding: 10px 0;
+  line-height: 1.6;
+}
+
+.box-container-1 {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  /* background-color: darkblue; */
+  padding: 40px 10px;
+}
+.box-container-2 {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  /* background-color: red; */
+  padding: 50px 20px;
+}
+.box-container-3 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  /* background-color: darkblue; */
+  padding: 40px 10px;
+}
+.box-container-2 h3 {
+  color: white;
+  font-size: 19px;
+  font-weight: 600;
+}
+.box-container-2 p {
+  color: white;
+  font-size: 16px;
+  opacity: 50%;
+}
+.box-container-2 i {
+  font-size: 20px;
+  color: white;
+}
+
+.box-container-2 .row {
+  gap: 25px;
+}
+.address li {
+  display: flex;
+  gap: 10px;
+  margin: 10px 0;
+}
+.email-form-container {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+}
+.email-input {
+  width: 100%;
+  height: 60px; 
+  padding: 0 80px 0 25px;
+  background-color: transparent;
+  border: 1.5px solid #4a5568;
+  border-radius: 50px;
+  color: #e2e8f0;
+  font-size: 16px;
+  box-sizing: border-box; 
+  transition: border-color 0.3s ease;
+}
+.email-input::placeholder {
+  color: #a0aec0;
+}
+
+.email-input:focus {
+  outline: none;
+  border-color: #718096;
+}
+.submit-button {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 50px;
+  height: 50px;
+  background-color: #fca311;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.text-parti p {
+  color: white;
+  opacity: 50%;
+  padding: 10px 0;
+  line-height: 1.6;
+}
+.text-parti h3 {
+  color: white;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.last-part-2{
+  /* background-color: red; */
+  padding: 20px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.last-part-2 p {
+  color: white;
+  font-size: 16px;
+  opacity: 50%;
+}
+.textpart h3 {
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+}
+.icons-circle {
+  display: inline-block;
+  padding: 10px;
+  background-color: red;
+  border-radius: 50%;
+}
 @media screen and (max-width: 768px) {
   .col-50 {
     width: 100%;
@@ -855,11 +1091,57 @@ nav .active {
     width: 50%;
     margin-bottom: 30px;
   }
+  nav {
+    position: relative;
+  }
+  .navbar-last i {
+    display: block;
+  }
   .navbar-list {
     display: none;
+    position: absolute;
+    background-color: #042832;
+    flex-direction: column;
+    width: 100%;
+    top: 80px;
+    right: 0px;
+    align-items: flex-start;
+    padding: 0 30px;
+    z-index: 99;
   }
+
   .timeline-item.start .timeline-point {
     top: 50px;
     left: 330px;
   }
+  .trading-card {
+    flex-direction: column;
+  }
+  .shownav{
+    display: block;
+  }
+}
+
+
+@media screen and (max-width:480px) {
+    .col-sd-100 {
+        width: 100%;
+    }
+
+    .col-sd-50 {
+        width: 50%;
+    }
+
+    .col-sd-33 {
+        width: 33.33%;
+    }
+
+    .col-sd-25 {
+        width: 25%;
+    }
+
+    .navbar-last .design{
+      padding: 10px 15px;
+      /* background-color: #00d1a7; */
+    }
 }
