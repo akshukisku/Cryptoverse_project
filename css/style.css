@@ -692,6 +692,7 @@ nav .active {
   justify-content: center;
   align-items: center;
   border-radius: 7px;
+  margin-top: 20px;
 }
 
 .box-container figure {
@@ -700,7 +701,7 @@ nav .active {
 .image-section {
   padding: 20px 0;
 }
-.profile-section {
+.profile-section-2 {
   display: flex;
   align-items: center;
   gap: 20px;
@@ -1061,6 +1062,7 @@ nav .active {
 
 .last-part-2{
   /* background-color: red; */
+  width: 100%;
   padding: 20px 10px;
   display: flex;
   align-items: center;
@@ -1079,9 +1081,20 @@ nav .active {
 .icons-circle {
   display: inline-block;
   padding: 10px;
-  background-color: red;
+  background-color: #0e413e;
   border-radius: 50%;
 }
+.icons-circle i {
+  color: white;
+  font-size: 20px;
+}
+.icons-section {
+  display: flex;
+  margin-top: 50px;
+  align-items: center;
+  gap: 15px;
+}
+
 @media screen and (max-width: 768px) {
   .col-50 {
     width: 100%;
@@ -1120,6 +1133,26 @@ nav .active {
   .shownav{
     display: block;
   }
+  .feature .boxing .row{
+    /* background-color: red; */
+    justify-content: center;
+  }
+  .client-section .row{
+    /* background-color: red; */
+    justify-content: center;
+}
+.client-section .box-container{
+    /* background-color: red; */
+    margin-top: 20px;
+}
+.exchange-section .list-part{
+  /* background-color: red; */
+  margin-top: 20px;
+  flex-direction: column;
+}
+.exchange-section .list-part .box-2 {
+    max-width: 150px;
+    width: 100%;
 }
 
 
